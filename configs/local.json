@@ -1,0 +1,303 @@
+{
+  "config_version": 1,
+  "phase": "foundation",
+  "dataset_id": "48524b56000040008000000000000001",
+  "proxy": {
+    "transport": "stdio_jsonl",
+    "max_inflight": 1,
+    "request_timeout_ms": 60000,
+    "max_line_bytes": 16384
+  },
+  "ring": {
+    "algorithm": "sha256-u64be-v1",
+    "epoch": 1,
+    "seed": 42,
+    "virtual_nodes_per_node": 128
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12111
+    },
+    {
+      "id": 1,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12112
+    },
+    {
+      "id": 2,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12113
+    },
+    {
+      "id": 3,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12114
+    },
+    {
+      "id": 4,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12115
+    },
+    {
+      "id": 5,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12116
+    },
+    {
+      "id": 6,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12117
+    },
+    {
+      "id": 7,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12118
+    },
+    {
+      "id": 8,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12119
+    },
+    {
+      "id": 9,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12120
+    },
+    {
+      "id": 10,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12121
+    },
+    {
+      "id": 11,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12122
+    },
+    {
+      "id": 12,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12123
+    },
+    {
+      "id": 13,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12124
+    },
+    {
+      "id": 14,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12125
+    },
+    {
+      "id": 15,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12126
+    },
+    {
+      "id": 16,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12127
+    },
+    {
+      "id": 17,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12128
+    },
+    {
+      "id": 18,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12129
+    },
+    {
+      "id": 19,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12130
+    },
+    {
+      "id": 20,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12131
+    },
+    {
+      "id": 21,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12132
+    },
+    {
+      "id": 22,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12133
+    },
+    {
+      "id": 23,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12134
+    },
+    {
+      "id": 24,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12135
+    },
+    {
+      "id": 25,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12136
+    },
+    {
+      "id": 26,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12137
+    },
+    {
+      "id": 27,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12138
+    },
+    {
+      "id": 28,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12139
+    },
+    {
+      "id": 29,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12140
+    },
+    {
+      "id": 30,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12141
+    },
+    {
+      "id": 31,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12142
+    },
+    {
+      "id": 32,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12143
+    },
+    {
+      "id": 33,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12144
+    },
+    {
+      "id": 34,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12145
+    },
+    {
+      "id": 35,
+      "role": "active",
+      "host": "127.0.0.1",
+      "memcached_port": 12146
+    }
+  ],
+  "memcached": {
+    "protocol": "basic_text",
+    "memory_mib_per_node": 64,
+    "max_item_bytes": 16777216,
+    "ttl_seconds": 0,
+    "connect_timeout_ms": 1000,
+    "operation_timeout_ms": 5000,
+    "noreply": false
+  },
+  "mysql": {
+    "host": "127.0.0.1",
+    "port": 13306,
+    "database": "hrkv",
+    "username_env": "HRKV_MYSQL_USER",
+    "password_env": "HRKV_MYSQL_PASSWORD",
+    "connect_timeout_ms": 1000,
+    "operation_timeout_ms": 1500
+  },
+  "objects": {
+    "max_table_bytes": 128,
+    "max_key_bytes": 1024,
+    "max_value_bytes": 1024,
+    "max_objects": 1000000,
+    "version_policy": "immutable_versions",
+    "ack_policy": "cache_ack_async_backup"
+  },
+  "coding": {
+    "enabled": true,
+    "k1": 4,
+    "m1": 2,
+    "k2": 2,
+    "m2": 2,
+    "chunk_bytes": 1048576,
+    "example_value_bytes": 1024,
+    "example_objects_per_chunk": 1024,
+    "parity_layout": "whole_item_v1",
+    "layout": "hierarchical_data_only_v1"
+  },
+  "grouping": {
+    "enabled": true,
+    "value_bytes": 1024,
+    "seal_policy": "full_only"
+  },
+  "read": {
+    "degraded_enabled": true,
+    "mysql_fallback_enabled": true,
+    "cache_refill_enabled": true,
+    "hrkv_policy": "column_first",
+    "hrkv_budget_ms": 60000,
+    "hrkv_max_helper_gets": 4096
+  },
+  "replay": {
+    "mode": "sequential",
+    "trace_format": "hrkv-jsonl-v1",
+    "trace_path": null,
+    "verify_bytes": true,
+    "seed": 42
+  },
+  "experiment": {
+    "output_dir": "results/local",
+    "capture_memcached_stats": true,
+    "save_sanitized_config": true
+  },
+  "encoding": {
+    "cycle_budget_ms": 60000,
+    "drain_budget_ms": 300000,
+    "max_stripes_per_cycle": 1
+  }
+}

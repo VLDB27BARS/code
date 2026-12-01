@@ -1,0 +1,8 @@
+build*/
+runtime/
+results/
+__pycache__/
+*.py[cod]
+.env
+*.pem
+*.key
